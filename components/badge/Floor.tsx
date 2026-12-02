@@ -148,7 +148,7 @@ export function CheckIn() {
 }
 
 const BANNER_TONE: Record<string, string> = {
-  bharatritu: "orange",
+  dronevehicles: "orange",
   airquality: "teal",
   finances: "navy",
   "hand-gesture": "orange",
@@ -158,12 +158,12 @@ function BannerArt({ slug }: { slug: string }) {
   if (slug === "hand-gesture") {
     return <HandSkeleton landmarks={SAMPLE_POSES.OPEN_PALM} className="badge-art-hand" fit="start" />;
   }
-  if (slug === "bharatritu") {
+  if (slug === "dronevehicles") {
     return (
-      <ul className="badge-art-stamps" aria-label="Verdicts the engine assigns">
-        <li data-v="ok">Verified</li>
-        <li data-v="mid">Under Review</li>
-        <li data-v="bad">Flagged</li>
+      <ul className="badge-art-stamps" aria-label="Vehicle classes the model detects">
+        <li data-v="ok">Car</li>
+        <li data-v="mid">Van</li>
+        <li data-v="bad">Truck</li>
       </ul>
     );
   }

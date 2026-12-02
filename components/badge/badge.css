@@ -1457,7 +1457,7 @@ html.badge-scrolling:has(.badge-root) {
     font-size: clamp(2.1rem, 2.85vw, 2.6rem);
   }
 
-  .badge-root .badge-banner[data-slug="bharatritu"] .badge-banner-sheet {
+  .badge-root .badge-banner[data-slug="dronevehicles"] .badge-banner-sheet {
     min-height: 560px;
   }
 

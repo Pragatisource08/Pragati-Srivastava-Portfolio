@@ -64,18 +64,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "bharatritu",
-    name: "BharatRitu",
-    tagline: "Crowd-sourced weather reports, checked before anyone trusts them.",
-    context: "Smart India Hackathon 2026 · Team Lead",
-    aim: "Let citizens report weather events, and decide automatically which reports to trust.",
+    slug: "dronevehicles",
+    name: "Drone Vehicle Detection",
+    tagline: "Finding and tracking vehicles in drone footage.",
+    context: "Computer vision project · November 2026",
+    aim: "Detect vehicles from above and follow each one across video frames.",
     points: [
-      "Built REST endpoints (GET, POST, PATCH) with Next.js Route Handlers and TypeScript. Each citizen report is validated, geocoded, and passed through a multi-stage verification pipeline.",
-      "Designed a weighted credibility-scoring engine that combines four signals: live-weather match, source trust, corroboration, and location confidence. It marks each report Verified, Under Review, or Flagged.",
-      "Integrated the Open-Meteo weather API with a 5-second timeout and a fail-soft fallback, so a third-party outage never blocks a report submission.",
+      "Fine-tuned YOLO11n on the VisDrone aerial dataset (PyTorch, Ultralytics), reaching 0.69 mAP50 on cars at 1.6 ms per image.",
+      "Tuned the confidence threshold and input resolution for drone video in OpenCV, raising average detections per frame from 24 to 85.",
+      "Added ByteTrack tracking for 5 vehicle classes and measured how long track IDs persist: 201 of 686 lasted 15 or more frames.",
     ],
-    stack: ["Next.js", "TypeScript", "REST APIs", "Open-Meteo API"],
-    link: { label: "View source", url: "https://github.com/Pragatisource08/BharatRitu" },
+    stack: ["Python", "YOLO11n", "ByteTrack", "PyTorch", "OpenCV", "VisDrone"],
+    link: { label: "View source", url: "https://github.com/Pragatisource08/Drone-Vehicle-Detection" },
   },
   {
     slug: "airquality",
@@ -123,7 +123,6 @@ export const projects: Project[] = [
 
 export const fallbacks = [
   { failure: "Port 8888 is already taken", recovery: "Binds the next free port", source: "PR #906", href: "#merge-desk" },
-  { failure: "The weather API goes down", recovery: "The report still goes through", source: "BharatRitu", href: "#expo" },
   {
     failure: "The same question comes in twice",
     recovery: "Served from cache, no API call",
@@ -184,5 +183,6 @@ export const skills = {
   "Backend & web": ["Flask", "Next.js", "REST APIs", "SQLAlchemy", "Jinja2", "HTML", "CSS", "Chart.js", "CesiumJS"],
   Databases: ["SQLite", "MySQL", "Pinecone"],
   "AI / LLM": ["Google Gemini API", "Vector embeddings", "Similarity search"],
-  Tools: ["Git", "GitHub", "VS Code", "AWS EC2"],
+  "Computer vision": ["YOLO11n (Ultralytics)", "ByteTrack", "PyTorch", "OpenCV"],
+  Tools: ["Git", "GitHub", "VS Code", "AWS EC2", "Amazon S3", "Google Colab", "Kaggle"],
 } as const;
