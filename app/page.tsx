@@ -1,5 +1,5 @@
 import { Icon } from "@/components/icons";
-import { links, profile } from "@/lib/content";
+import { links } from "@/lib/content";
 import { BadgeWorld, CopyAddress, PassToggle } from "@/components/badge/BadgeWorld";
 import { LanyardBadge } from "@/components/badge/LanyardBadge";
 import { PlanB } from "@/components/badge/PlanB";
@@ -37,8 +37,8 @@ export default function Home() {
           </h1>
           <PlanB />
           <p className="badge-hook-sub">
-            I&rsquo;m {profile.name}, a backend engineer building Python services, REST APIs, and applied AI. Team Lead
-            at Smart India Hackathon 2026. NASA Space Apps 2025 Global Nominee.
+            I&rsquo;m Pragati, and I build applied AI on Python backends: retrieval pipelines with Gemini and Pinecone,
+            and computer vision models for drone footage. Global Nominee, NASA Space Apps 2025.
           </p>
           <div className="badge-hero-actions">
             <a className="badge-btn-primary badge-btn-lg" href={links.mailto}>

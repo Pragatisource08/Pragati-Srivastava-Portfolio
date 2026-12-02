@@ -14,7 +14,7 @@ const mono = Overpass_Mono({ subsets: ["latin"], variable: "--badge-mono", displ
 export const metadata: Metadata = {
   title: "Pragati Srivastava — Backend Engineer & Developer",
   description:
-    "Pragati Srivastava, backend engineer: Python backends, REST APIs, and applied AI. Team Lead at Smart India Hackathon 2026.",
+    "Pragati Srivastava builds applied AI on Python backends: retrieval pipelines with Gemini and Pinecone, and computer vision models for drone footage. Global Nominee, NASA Space Apps 2025.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

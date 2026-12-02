@@ -4,7 +4,7 @@ export const profile = {
   role: "Backend engineer",
   focus: "Python backends, REST APIs, and applied AI",
   summary:
-    "Computer science undergraduate building production Python backends and REST APIs. I built a Gemini-powered pipeline with Pinecone similarity search during a Generative AI internship, and I have merged pull requests in open source.",
+    "I'm Pragati, and I build applied AI on Python backends: retrieval pipelines with Gemini and Pinecone, and computer vision models for drone footage. Global Nominee, NASA Space Apps 2025.",
   degree: "B.Tech, Computer Science & Engineering",
   university: "Dr. A.P.J. Abdul Kalam Technical University",
   years: "2024 – 2028",
