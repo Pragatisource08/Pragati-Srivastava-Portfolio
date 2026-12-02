@@ -11,10 +11,28 @@ const display = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--badge
 const body = Overpass({ subsets: ["latin"], variable: "--badge-body", display: "swap" });
 const mono = Overpass_Mono({ subsets: ["latin"], variable: "--badge-mono", display: "swap" });
 
+// On Vercel this is the project's production domain; locally it falls back to the dev server.
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3000";
+
+const title = "Pragati Srivastava — Backend Engineer & Developer";
+const description =
+  "Pragati Srivastava builds applied AI on Python backends: retrieval pipelines with Gemini and Pinecone, and computer vision models for drone footage. Global Nominee, NASA Space Apps 2025.";
+
 export const metadata: Metadata = {
-  title: "Pragati Srivastava — Backend Engineer & Developer",
-  description:
-    "Pragati Srivastava builds applied AI on Python backends: retrieval pipelines with Gemini and Pinecone, and computer vision models for drone footage. Global Nominee, NASA Space Apps 2025.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Pragati Srivastava",
+    title,
+    description,
+    locale: "en_IN",
+  },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
